@@ -1,0 +1,6 @@
+Name: Неміш Сергій Сергійович
+Hostname: ubuntu
+IP: 10.0.2.15
+OS: Ubuntu 26.04.1 LTS
+CPU: 2 (AMD Ryzen 5 3600X)
+RAM: 3.3Gi (4 GB)
