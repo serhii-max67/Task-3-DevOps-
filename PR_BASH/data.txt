@@ -1,0 +1,8 @@
+192.168.1.1
+user@gmail.com
+10.0.0.1
+admin@example.com
+172.16.0.5
+test@ukd.edu.ua
+Hello Linux
+8.8.8.8
